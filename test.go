@@ -1,3 +1,2 @@
 clean file
 another clean line
-ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghij
